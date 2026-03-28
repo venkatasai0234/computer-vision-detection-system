@@ -1,0 +1,8 @@
+venv/
+# Local CVAT install (clone + Docker volumes); do not commit upstream tree
+cvat/
+__pycache__/
+*.pyc
+.DS_Store
+output/
+*.pt
